@@ -8,21 +8,16 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Tic-Tac-Toe</h2>
-    <div class="gameboard">
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-        <div class="cells"></div>
-    </div>
-    <div class="restart-btn">
-        <p class="message">Let's Play!</p>
-        <button>Restart Game</button>
+    <h1>Tic-Tac-Toe</h1>
+    <form action="" class="play-game" id="start-form">
+        <input type="text" id="player1-name" placeholder="Enter Player 1 name" required>
+        <input type="text" id="player2-name" placeholder="Enter Player 2 name" required>
+        <button id="start-btn" type="submit">Start Game</button>
+    </form>
+    <div class="gameboard"></div>
+    <div class="controls">
+        <p class="display-message"></p>
+        <button id="restart-btn">Restart Game</button>
     </div>
 </body>
 </html>
